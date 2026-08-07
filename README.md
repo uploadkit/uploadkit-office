@@ -50,6 +50,17 @@ policy = OfficePolicy(kinds=frozenset({OfficeKind.DOCX, OfficeKind.XLSX}))
 | `default_office_validators` / `default_async_office_validators` | Public |
 | Async validator equivalents | Public |
 
+## Coverage
+
+The coverage badge is a **measured** total from
+`coverage report --include='src/*'`, not an aspirational 100%. CI enforces
+`--fail-under=80`.
+
+Most of the gap is defensive and format-variant code in `metadata.py`
+(XLSX/PPTX/ODF detection, macros, external links). Validators and policies are
+largely covered. Unlike Core / framework adapters, this package does not claim
+100% yet — fixtures for those branches are welcome.
+
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).
