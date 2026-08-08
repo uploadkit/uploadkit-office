@@ -1,7 +1,7 @@
 # uploadkit-office
 
 [![CI](https://github.com/uploadkit/uploadkit-office/actions/workflows/ci.yml/badge.svg)](https://github.com/uploadkit/uploadkit-office/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/badge/coverage-79%25-yellow)](https://github.com/uploadkit/uploadkit-office/actions/workflows/ci.yml)
+[![Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen)](https://github.com/uploadkit/uploadkit-office/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)](pyproject.toml)
 
 Office document validators, policies, and metadata for UploadKit.
@@ -56,9 +56,9 @@ The coverage badge is a **measured** total from
 `coverage report --include='src/*'`, not an aspirational 100%. CI enforces
 `--fail-under=80`.
 
-Most of the gap is defensive and format-variant code in `metadata.py`
-(XLSX/PPTX/ODF detection, macros, external links). Validators and policies are
-largely covered. Unlike Core / framework adapters, this package does not claim
+Most of the remaining gap is defensive and format-variant code in `metadata.py`
+(edge-case ZIP/ODF parsing, zip-bomb heuristics). Validators and policies are
+fully covered. Unlike Core / framework adapters, this package does not claim
 100% yet — fixtures for those branches are welcome.
 
 ## Changelog
